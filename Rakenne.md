@@ -61,5 +61,5 @@ NodeTest
 
 Huomioitavaa rakenteessa on se, että App-kansio pitää sisällään kaiken front-end koodin ja se bundlataan Webpackillä bundle.js-tiedostoon. Public ja Fonts-kansiot puolestaan laitetaan staattisiksi resursseiksi, eli niihin pääsee vapaasti käsiksi koodista ja selaimesta. Functions-kansio puolestaan pitää sisällään Node-serverin koodin suurimmilta osin, lukuunottamatta main.js:ää, joka on Entry-Point koko sovellukselle.
 
-|[<- Edellinen](https://github.com/Jamppa88/NodeTest/wiki/Johdanto)|[Seuraava ->](https://github.com/Jamppa88/NodeTest/wiki/Serveri)|
+|[<- Edellinen](https://github.com/Jamppa88/NodeTest/wiki/Johdanto)|[Seuraava ->](https://github.com/Jamppa88/NodeTest/wiki/UML-kaavio)|
 |:-:|:-:|
