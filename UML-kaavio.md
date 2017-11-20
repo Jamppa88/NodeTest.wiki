@@ -4,7 +4,7 @@
 
 ## Käyttöliittymä
 
-[![UMLz](https://github.com/Jamppa88/NodeTest/blob/master/Appi.png)](https://github.com/Jamppa88/NodeTest/blob/master/Appi.png)
+[![UMLz](https://github.com/Jamppa88/NodeTest/blob/master/Appi.png)](https://raw.githubusercontent.com/Jamppa88/NodeTest/master/Appi.png)
 
 ## Tietokanta
 
